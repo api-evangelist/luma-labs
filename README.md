@@ -74,7 +74,6 @@ Everything profiled for Luma AI is published on APIs.io rather than in this repo
 
 ### APIs (8)
 
-- [Luma Dream Machine API](https://apis.io/apis/luma-labs/dream-machine-api/) — The Dream Machine API exposes Luma's Ray and Photon model families for programmatic image and video generation. It provides endpoints for creating, listing,…
 - [Luma AI Concepts API](https://apis.io/apis/luma-labs/luma-labs-concepts-api/) — The Concepts API from Luma AI — 1 operation(s) for concepts.
 - [Luma AI Credits API](https://apis.io/apis/luma-labs/luma-labs-credits-api/) — The Credits API from Luma AI — 1 operation(s) for credits.
 - [Luma AI Generations API](https://apis.io/apis/luma-labs/luma-labs-generations-api/) — The Generations API from Luma AI — 4 operation(s) for generations.
@@ -82,6 +81,7 @@ Everything profiled for Luma AI is published on APIs.io rather than in this repo
 - [Luma AI System API](https://apis.io/apis/luma-labs/luma-labs-system-api/) — The System API from Luma AI — 1 operation(s) for system.
 - [Luma AI Video API](https://apis.io/apis/luma-labs/luma-labs-video-api/) — The Video API from Luma AI — 3 operation(s) for video.
 - [Luma Agents API (uni-1)](https://apis.io/apis/luma-labs/agents-uni/) — Agent-style image generation/editing with a reasoning endpoint and a generation endpoint. Uses /v1/generations submit and /v1/generations/{generation_id}…
+- [Luma AI Ping API](https://apis.io/apis/luma-labs/luma-labs-ping-api/) — The Ping API from Luma AI, for ping.
 
 ### Published properties
 
@@ -91,7 +91,24 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Luma Labs Agentic Access](https://apis.io/agentic-access/luma-labs/luma-labs-agentic-access/)
+- [Luma AI Agentic Access](https://apis.io/agentic-access/luma-labs/luma-labs-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Generation](https://apis.io/schemas/luma-labs/luma-labs-generation/)
+- [GenerationRequest](https://apis.io/schemas/luma-labs/luma-labs-generation-request/)
+- [ImageGenerationRequest](https://apis.io/schemas/luma-labs/luma-labs-image-generation-request/)
+- [ListGenerationResponse](https://apis.io/schemas/luma-labs/luma-labs-list-generation-response/)
+- [ReframeImageRequest](https://apis.io/schemas/luma-labs/luma-labs-reframe-image-request/)
+- [ReframeVideoRequest](https://apis.io/schemas/luma-labs/luma-labs-reframe-video-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Luma Labs Context](https://apis.io/jsonld/luma-labs/luma-labs-context/)
 
 #### Collections (7)
 
@@ -105,30 +122,36 @@ Postman and Open Collection request collections.
 - [Luma Dream Machine Concepts System API](https://apis.io/collections/luma-labs/open-luma-labs-system-api/)
 - [Luma Dream Machine Concepts Video API](https://apis.io/collections/luma-labs/open-luma-labs-video-api/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Luma AI API Rules](https://apis.io/rules/luma-labs/luma-labs-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Luma Labs Authentication](https://apis.io/security/luma-labs/luma-labs-authentication/)
-- [Luma Labs Domain Security](https://apis.io/security/luma-labs/luma-labs-domain-security/)
+- [Luma AI Authentication](https://apis.io/security/luma-labs/luma-labs-authentication/)
+- [Luma AI Domain Security](https://apis.io/security/luma-labs/luma-labs-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Luma Labs Plans Pricing](https://apis.io/plans/luma-labs/luma-labs-plans-pricing/)
+- [Luma AI Plans Pricing](https://apis.io/plans/luma-labs/luma-labs-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Luma Labs Rate Limits](https://apis.io/rate-limits/luma-labs/luma-labs-rate-limits/)
+- [Luma AI Rate Limits](https://apis.io/rate-limits/luma-labs/luma-labs-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Luma Labs Finops](https://apis.io/finops/luma-labs/luma-labs-finops/)
+- [Luma AI Finops](https://apis.io/finops/luma-labs/luma-labs-finops/)
 
 ## Where to find this API
 
@@ -136,7 +159,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://lumalabs.ai)
 - [Documentation](https://docs.lumalabs.ai)
+- [Getting started](https://docs.agents.lumalabs.ai/guides/quickstart/)
+- [API reference](https://docs.lumalabs.ai/reference)
 - [Pricing](https://lumalabs.ai/pricing)
+- [Sign up](https://auth.lumalabs.ai/sign-up?client_id=client_01JEPBX392F635E24E17DGY3NX&redirect_uri=https%3A%2F%2Fapp.lumalabs.ai%2Fauth%2Fcallback&state=Fe26.2*1*a8f47162be7c349964bd26aa86fe890bfbdd30cc893cb8ba31ef49bbcd52ed93*l_TR1YUpadXKBothfXA9Cw*CU34jfGX_1UJSAQRaIGFzoL1eKT0LtNep_zwU3c6vA1Ofmb6TZCsWCVRljWtUozxXgTYDiee-wurzMBR2O_koyiHZuJo5JJ-N20fctW0qZLLmFrVbiZ4z1lJw26sxcYWCodUkq40PkpUcAjVkrcV7BOA9ZcvX61rm72FQZR8bGyWlwQJNnX9YwGQSxp5vPWu*1796873987801*2dcea80c85317c7d137ec35c6a94846ff7d80c3fa5717ce18036a4205b695986*KaFf1BTss6vCXq96pM6K1FAH_4cvA3vLEhe4mTYUdz8%7E2&authorization_session_id=01M9F00033YP8SJT6Z85D85ZCN)
+- [Changelog](https://docs.lumalabs.ai/changelog)
 - [Blog](https://lumalabs.ai/blog)
 - [Terms of service](https://lumalabs.ai/legal/tos)
 - [Privacy policy](https://lumalabs.ai/legal/privacy-policy)
@@ -144,18 +171,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 37.4** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 41.3** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 45.3 |
-| Contract governance | 0.0 |
-| Operational transparency | 7.9 |
-| Developer ergonomics | 41.7 |
-| Access clarity | 50.0 |
+| Contract quality | 51.3 |
+| Contract governance | 13.6 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 47.6 |
+| Access clarity | 51.1 |
 
-**Agent readiness 17.9** — agent-aware
+**Agent readiness 19.2** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -178,8 +205,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 18.2** — AI & Biometrics
+**Regulatory alignment 12.7** — AI & Biometrics
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/luma-labs/](https://apis.io/providers/luma-labs/).
 

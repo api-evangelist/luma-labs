@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Luma AI is a generative media company best known for Dream Machine, a family of image and video models including Ray (video), Photon and Photon Flash (image). The Dream Machine API gives developers access to text-to-video, image-to-video, image generation, upscaling, video modification with style transfer, reframing, audio attachment, and concept controls. Luma serves creators, agencies, and product teams building generative media features, and monetizes through consumer subscription tiers (Plus, Pro, Ultra), team and enterprise plans, and a credit-based developer API.
+Luma AI is a generative media company best known for Dream Machine, a family of image and video models including Ray (video), Photon and Photon Flash (image). The Dream Machine API gives developers access to text-to-video, image-to-video, image generation, upscaling, video modification with style transfer, reframing, audio attachment, and concept controls. Luma serves creators, agencies, and product teams building generative media features, and monetizes through consumer subscription tiers (Plus, Pro, Ultra), team and enterprise plans, and a credit-based developer API. It focuses on AI‑driven content creation, offering tools for visual storytelling, marketing assets, and creative workflows.
 
 **Areas:** Artificial Intelligence · Generative AI · Video · Image · Video Generation · Image-to-Video · Upscaling · Reframing · Dream Machine · Ray · Photon · Creative Tools
 
@@ -72,14 +72,10 @@ Luma AI is a generative media company best known for Dream Machine, a family of 
 
 Everything profiled for Luma AI is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/luma-labs/](https://apis.io/providers/luma-labs/)** — or go straight to one of the APIs or properties below.
 
-### APIs (8)
+### APIs (4)
 
-- [Luma AI Concepts API](https://apis.io/apis/luma-labs/luma-labs-concepts-api/) — The Concepts API from Luma AI — 1 operation(s) for concepts.
 - [Luma AI Credits API](https://apis.io/apis/luma-labs/luma-labs-credits-api/) — The Credits API from Luma AI — 1 operation(s) for credits.
 - [Luma AI Generations API](https://apis.io/apis/luma-labs/luma-labs-generations-api/) — The Generations API from Luma AI — 4 operation(s) for generations.
-- [Luma AI Image API](https://apis.io/apis/luma-labs/luma-labs-image-api/) — The Image API from Luma AI — 2 operation(s) for image.
-- [Luma AI System API](https://apis.io/apis/luma-labs/luma-labs-system-api/) — The System API from Luma AI — 1 operation(s) for system.
-- [Luma AI Video API](https://apis.io/apis/luma-labs/luma-labs-video-api/) — The Video API from Luma AI — 3 operation(s) for video.
 - [Luma Agents API (uni-1)](https://apis.io/apis/luma-labs/agents-uni/) — Agent-style image generation/editing with a reasoning endpoint and a generation endpoint. Uses /v1/generations submit and /v1/generations/{generation_id}…
 - [Luma AI Ping API](https://apis.io/apis/luma-labs/luma-labs-ping-api/) — The Ping API from Luma AI, for ping.
 
@@ -93,7 +89,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Luma AI Agentic Access](https://apis.io/agentic-access/luma-labs/luma-labs-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (7)
 
 The data models the API reads and writes.
 
@@ -101,6 +97,7 @@ The data models the API reads and writes.
 - [GenerationRequest](https://apis.io/schemas/luma-labs/luma-labs-generation-request/)
 - [ImageGenerationRequest](https://apis.io/schemas/luma-labs/luma-labs-image-generation-request/)
 - [ListGenerationResponse](https://apis.io/schemas/luma-labs/luma-labs-list-generation-response/)
+- [ModifyVideoRequest](https://apis.io/schemas/luma-labs/luma-labs-modify-video-request/)
 - [ReframeImageRequest](https://apis.io/schemas/luma-labs/luma-labs-reframe-image-request/)
 - [ReframeVideoRequest](https://apis.io/schemas/luma-labs/luma-labs-reframe-video-request/)
 
